@@ -1,25 +1,25 @@
 class Understudy < Formula
   desc "A drop-in, CPU-only proxy for System One decision models that learns per-question understudents from the lead's answers"
   homepage "https://github.com/endgame-labs/understudy"
-  version "0.1.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0/understudy-aarch64-apple-darwin.tar.xz"
-      sha256 "3b063962d58389cacaae10ae24177906088c38b718c83942931f023f76862ee4"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.3.1/understudy-aarch64-apple-darwin.tar.xz"
+      sha256 "b34f8345bdfa0866129fc3f90db908a6a3246d51ea0b279226bde779ac65bdcf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0/understudy-x86_64-apple-darwin.tar.xz"
-      sha256 "6b2e0a86f0c0cef03a13d7d94228207b226c16ac55d906e26283e0d15f514531"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.3.1/understudy-x86_64-apple-darwin.tar.xz"
+      sha256 "326a5abe315ef979631fca8327e4a680e081ffd14dcc7aec6d871438d2a22ec8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0/understudy-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3e7541fac8a5308c4c6a2e2f933297f25bcc267175ee6131ab6b0c9dde8d5c27"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.3.1/understudy-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a5141299e1b1bcfa2a6386f6de6df53667184e8e1c7cdf2518dce7e85f840f6f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0/understudy-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "058d737950b7b17b61ea880ec7916fdae8e75db88ec826e4b8b575fc7f93b2dd"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.3.1/understudy-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fb3a9ba4519edd0330fc3ec33dfe04e36f5c9eb1e90857c2effd06d40ac8ab24"
     end
   end
   license "MIT"
