@@ -1,25 +1,25 @@
 class Understudy < Formula
   desc "A drop-in, CPU-only proxy for System One decision models that learns per-question understudents from the lead's answers"
   homepage "https://github.com/endgame-labs/understudy"
-  version "0.1.0-preview.2"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0-preview.2/understudy-aarch64-apple-darwin.tar.xz"
-      sha256 "d7425ea862f80977ddc75028161582d92ee222d5e518fb7b031809c42c980de2"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.2/understudy-aarch64-apple-darwin.tar.xz"
+      sha256 "a7f8d718837ff7bf892c96a207951f5303df852166719d1bc74597bb2a027292"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0-preview.2/understudy-x86_64-apple-darwin.tar.xz"
-      sha256 "d7818a1d25da602ed4b456e5178157987552d6114fab4b8bda0f2e8b4cc0abf4"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.2/understudy-x86_64-apple-darwin.tar.xz"
+      sha256 "bedc6521e05ca3e94048ac32458e2bde0beaf259374e7d04798e8d94a9a92efa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0-preview.2/understudy-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "014d96d147113cad37decaf2d2d15e3f5183f78e98efa6f3138a8f71613eec43"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.2/understudy-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e11a20e335f664896cc8e01ee8776d9ccad39192624b297a8a0662900ff12c1d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.0-preview.2/understudy-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4185e706b9eb60a1bab16e7af17a4282d200a3aba3f913d7c3f5cb1bfef6bee2"
+      url "https://github.com/endgame-labs/understudy/releases/download/v0.1.2/understudy-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "cd26c6d6a20c51924a090614b6f7737014e063e7655b51596084383496ffc38b"
     end
   end
   license "MIT"
